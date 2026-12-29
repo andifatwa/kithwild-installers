@@ -1,0 +1,32 @@
+{
+  "name": "kithwild",
+  "productName": "Kithwild",
+  "version": "0.1.0",
+  "description": "Kithwild",
+  "author": "andifatwa",
+  "private": true,
+  "main": "main.js",
+  "build": {
+    "appId": "io.github.kithwild",
+    "files": [
+      "main.js",
+      "package.json",
+      "game/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  }
+}

@@ -1,0 +1,7 @@
+build/
+dist/
+node_modules/
+windows/game/
+windows/dist/
+package-lock.json
+*.p12
