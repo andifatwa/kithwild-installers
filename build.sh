@@ -32,6 +32,6 @@ if [ -z "${KEYSTORE:-}" ]; then
   keytool -genkeypair -keystore "$KEYSTORE" -storepass "$KEYSTORE_PASS" -alias kithwild -keyalg RSA -keysize 2048 -validity 10000 -dname CN=Kithwild
 fi
 export KEYSTORE_PASS
-"$tools/apksigner" sign --ks "$KEYSTORE" --ks-pass env:KEYSTORE_PASS --ks-key-alias kithwild --v4-signing-enabled false --out dist/Kithwild-0.1.0.apk build/aligned.apk
-"$tools/apksigner" verify dist/Kithwild-0.1.0.apk
+"$tools/apksigner" sign --ks "$KEYSTORE" --ks-pass env:KEYSTORE_PASS --ks-key-alias kithwild --v4-signing-enabled false --out dist/Kithwild-0.1.1.apk build/aligned.apk
+"$tools/apksigner" verify dist/Kithwild-0.1.1.apk
 ls -l dist

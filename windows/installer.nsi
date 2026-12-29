@@ -3,7 +3,7 @@
 Unicode true
 !include "MUI2.nsh"
 Name "Kithwild"
-OutFile "..\dist\Kithwild-Setup-0.1.0.exe"
+OutFile "..\dist\Kithwild-Setup-0.1.1.exe"
 InstallDir "$LOCALAPPDATA\Programs\Kithwild"
 RequestExecutionLevel user
 SetCompressor /SOLID lzma
@@ -23,7 +23,7 @@ Section
   CreateShortcut "$SMPROGRAMS\Kithwild.lnk" "$INSTDIR\Kithwild.exe"
   CreateShortcut "$DESKTOP\Kithwild.lnk" "$INSTDIR\Kithwild.exe"
   WriteRegStr HKCU "${KEY}" "DisplayName" "Kithwild"
-  WriteRegStr HKCU "${KEY}" "DisplayVersion" "0.1.0"
+  WriteRegStr HKCU "${KEY}" "DisplayVersion" "0.1.1"
   WriteRegStr HKCU "${KEY}" "DisplayIcon" "$INSTDIR\Kithwild.exe"
   WriteRegStr HKCU "${KEY}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
 SectionEnd

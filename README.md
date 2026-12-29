@@ -4,8 +4,8 @@ Installers for [Kithwild](installers/), an open-world creature, automation and s
 
 ## Install
 
-- **[Download for Windows 10 or 11](https://github.com/andifatwa/kithwild-installers/raw/main/installers/Kithwild-Setup-0.1.0.exe)** (94 MB)
-- **[Download for Android 11 or newer](https://github.com/andifatwa/kithwild-installers/raw/main/installers/Kithwild-0.1.0.apk)** (1.2 MB)
+- **[Download for Windows 10 or 11](https://github.com/andifatwa/kithwild-installers/raw/main/installers/Kithwild-Setup-0.1.1.exe)** (94 MB)
+- **[Download for Android 11 or newer](https://github.com/andifatwa/kithwild-installers/raw/main/installers/Kithwild-0.1.1.apk)** (2.1 MB)
 
 **Windows.** Run the setup file. It is not code-signed, so SmartScreen may warn: choose *More info*, then *Run anyway*. It installs for your user only.
 
