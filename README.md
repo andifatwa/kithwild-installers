@@ -1,8 +1,8 @@
 # Kithwild installers
 
-Installers for [Kithwild](https://github.com/andifatwa/kithwild-installers/releases/latest), an open-world creature, automation and survival game.
+Installers for [Kithwild](installers/), an open-world creature, automation and survival game.
 
-| Platform | File (under Releases) |
+| Platform | File (in [installers/](installers/)) |
 | --- | --- |
 | Windows 10 or 11, 64-bit | `Kithwild-Setup-0.1.0.exe` |
 | Android 11 or newer | `Kithwild-0.1.0.apk` |

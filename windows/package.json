@@ -23,7 +23,10 @@
         }
       ],
       "icon": "icon.png"
-    }
+    },
+    "electronLanguages": [
+      "en-US"
+    ]
   },
   "devDependencies": {
     "electron": "45.8.2",

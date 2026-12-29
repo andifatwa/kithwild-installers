@@ -7,6 +7,7 @@ OutFile "..\dist\Kithwild-Setup-0.1.0.exe"
 InstallDir "$LOCALAPPDATA\Programs\Kithwild"
 RequestExecutionLevel user
 SetCompressor /SOLID lzma
+SetCompressorDictSize 64
 !define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Kithwild"
 !define MUI_FINISHPAGE_RUN "$INSTDIR\Kithwild.exe"
 !insertmacro MUI_PAGE_INSTFILES
@@ -17,7 +18,7 @@ SetCompressor /SOLID lzma
 
 Section
   SetOutPath "$INSTDIR"
-  File /r "dist\win-unpacked\*"
+  File /r /x dxcompiler.dll /x dxil.dll "dist\win-unpacked\*" ; those two are for WebGPU, the game uses WebGL
   WriteUninstaller "$INSTDIR\Uninstall.exe"
   CreateShortcut "$SMPROGRAMS\Kithwild.lnk" "$INSTDIR\Kithwild.exe"
   CreateShortcut "$DESKTOP\Kithwild.lnk" "$INSTDIR\Kithwild.exe"
